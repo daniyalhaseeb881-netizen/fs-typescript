@@ -1,7 +1,5 @@
 name: Health app E2E Tests
 
-name: Health app E2E Tests
-
 on:
   push:
     branches: [ main, master ]
